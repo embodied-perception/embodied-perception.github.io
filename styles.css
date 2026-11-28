@@ -94,7 +94,8 @@ h2::before { content: ""; display: inline-block; height: 9px; width: 9px; backgr
 .papers-section { padding-bottom: 55px; }
 .papers-section .section-heading { margin-bottom: 10px; }
 .paper { display: grid; grid-template-columns: 220px 1fr; gap: 32px; padding: 27px 0; border-bottom: 1px solid var(--line); align-items: center; }
-.paper:last-child { border-bottom: 0; }
+.paper:last-of-type { border-bottom: 0; }
+.earlier-publications { margin: 24px 0 0; color: var(--muted); font-size: 14px; }
 .paper-image { background: white; border: 1px solid #e4e8e0; height: 137px; display: flex; align-items: center; justify-content: center; padding: 6px; overflow: hidden; }
 .paper-image img { width: 100%; height: 100%; object-fit: contain; transition: transform .25s; }
 .paper-image:hover img { transform: scale(1.025); }
