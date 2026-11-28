@@ -47,7 +47,7 @@ Original files are preserved. Higher-resolution copies, where available, are sto
 
 ## Paper metadata notes
 
-All 18 requested papers are included. iGPC appears first, PhysMoDPO follows TimelineControl, GeoPhys follows PhysMoDPO, and BLAZER precedes MALMM among the 2025 papers. The original 14 projects retain their requested order. Titles and publication details were checked against project pages and primary publication records on 27–28 November 2026.
+All 19 requested papers are included. iGPC appears first, PhysMoDPO follows TimelineControl, GeoPhys follows PhysMoDPO, and BLAZER precedes MALMM among the 2025 papers. The original 14 projects retain their requested order. Titles and publication details were checked against project pages and primary publication records on 27–28 November 2026.
 
 - The supplied StreamlineControl link is currently called **TimelineControl**.
 - KineMask's current paper title is **Learning to Generate Rigid Body Interactions with Video Diffusion Models**.

@@ -387,6 +387,25 @@
       "notes": "Project heading confirms ECCV 2026 accepted. Junaid and Ran are equal contribution."
     },
     {
+      "slug": "agora",
+      "shortName": "AGORA",
+      "title": "AGORA: Adversarial Generation Of Real-time Animatable 3D Gaussian Head Avatars",
+      "authors": [
+        "Ramazan Fazylov",
+        "Sergey Zagoruyko",
+        "Aleksandr Parkin",
+        "Stamatis Lefkimmiatis",
+        "Ivan Laptev"
+      ],
+      "venue": "ECCV ISA Workshop",
+      "year": 2026,
+      "url": "https://ramazan793.github.io/AGORA/",
+      "paperUrl": "https://arxiv.org/abs/2512.06438",
+      "image": "images/papers/agora.jpg",
+      "imageSource": "https://ramazan793.github.io/AGORA/static/images/method_overview.png",
+      "notes": "Title and author order verified on the official project page and arXiv v4 on 28 November 2026. ECCV 2026 Interactive Social Avatars (ISA) Workshop venue supplied by the user and confirmed by both sources. Thumbnail uses the complete method overview figure."
+    },
+    {
       "slug": "sf20k",
       "shortName": "SF20K",
       "title": "Long Story Short: Story-level Video Understanding from 20K Short Films",
