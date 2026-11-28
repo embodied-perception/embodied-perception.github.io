@@ -68,6 +68,7 @@ h2::before { content: ""; display: inline-block; height: 9px; width: 9px; backgr
 .news-list > li { display: grid; grid-template-columns: 100px 1fr; gap: 20px; padding-block: 13px; }
 .news-list time { color: var(--green); font-size: 13px; }
 .news-hiring p { margin: 0; }
+.news-hiring .hiring-apply { margin-top: 12px; }
 .hiring-roles { margin: 8px 0 0; padding-left: 20px; }
 .hiring-roles li + li { margin-top: 8px; }
 .team-section { padding-bottom: 50px; }
