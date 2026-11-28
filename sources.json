@@ -1,0 +1,541 @@
+{
+  "checked": "2026-11-27",
+  "biography": "Text supplied directly by Ivan Laptev on 2026-11-27.",
+  "researchSummary": "Editorial summary based on the linked lab research projects.",
+  "roles": "Team roles and email addresses follow the roster supplied by Ivan Laptev.",
+  "people": [
+    {
+      "name": "David Orlando Romero Mogrovejo",
+      "image": "images/people/david-romero.jpg",
+      "source": "https://daromog.github.io/",
+      "imageSource": "https://daromog.github.io/assets/img/foto_neurips_2.png",
+      "displayImage": "images/people/david-romero.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Junaid Ahmed Ansari",
+      "image": "images/people/junaid-ansari.jpg",
+      "source": "https://junaidcs032.github.io/",
+      "imageSource": "https://junaidcs032.github.io/images/junaid-ahmed.jpg",
+      "displayImage": "images/people/junaid-ansari.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Nina Konovalova",
+      "image": "images/people/nina-konovalova.jpg",
+      "source": "https://nina-konovalova.github.io/",
+      "imageSource": "https://Nina-Konovalova.github.io/images/%D1%8F.jpg",
+      "displayImage": "images/people/nina-konovalova.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Ramazan Fazylov",
+      "image": "images/people/ramazan-fazylov.jpg",
+      "source": "https://ramazan793.github.io/",
+      "imageSource": "https://ramazan793.github.io/images/me.jpg",
+      "displayImage": "images/people/ramazan-fazylov.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Ran Ding",
+      "image": "images/people/ran-ding.jpg",
+      "source": "https://randing2000.github.io/",
+      "imageSource": "https://randing2000.github.io/images/ran_more_photos/ran_photo_2026.jpg",
+      "displayImage": "images/people/high-resolution/ran-ding.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Yangsong Zhang",
+      "image": "images/people/yangsong-zhang.jpg",
+      "source": "https://mael-zys.github.io/",
+      "imageSource": "https://mael-zys.github.io/images/yangsong.jpg",
+      "displayImage": "images/people/yangsong-zhang.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Asif Hanif",
+      "image": "images/people/asif-hanif.jpg",
+      "source": "https://mbzuai.ac.ae/news-events/commencement-ceremonies/commencement-2025",
+      "imageSource": "https://mbzuai.ac.ae/content/media/styles/1_1_small/public/2026-07/asif-hanif.jpg?itok=efaH8H6Z",
+      "displayImage": "images/people/asif-hanif.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Fabio Pizzati",
+      "image": "images/people/fabio-pizzati.jpg",
+      "source": "https://fabvio.github.io/",
+      "imageSource": "https://fabvio.github.io/assets/img/fabio.png",
+      "displayImage": "images/people/high-resolution/fabio-pizzati.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Anujith Muraleedharan",
+      "image": "images/people/anujith-muraleedharan.jpg",
+      "source": "https://anujithm.github.io/",
+      "imageSource": "https://anujithm.github.io/images/Image1.png",
+      "displayImage": "images/people/anujith-muraleedharan.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Diana Turmakhan",
+      "image": "images/people/diana-turmakhan.jpg",
+      "source": "https://ritual-mbzuai.github.io/web/team/",
+      "imageSource": "https://ritual-mbzuai.github.io/web/images/uploads/team/Diana-Turmakhan.jpg",
+      "displayImage": "images/people/diana-turmakhan.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Jinyi Sun",
+      "image": "images/people/jinyi-sun.jpg",
+      "source": "https://xingxingzuo.github.io/people/",
+      "imageSource": "https://xingxingzuo.github.io/assets/img/people/jinyisun.jpg",
+      "displayImage": "images/people/jinyi-sun.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Maksat Kengeskanov",
+      "image": "images/people/maksat-kengeskanov.jpg",
+      "source": "https://mbzuai.ac.ae/news-events/commencement-ceremonies/commencement-2023",
+      "imageSource": "https://mbzuai.ac.ae/content/media/styles/1_1_small/public/2026-07/maksat-kengeskanov.jpg?itok=AidKIw8C",
+      "displayImage": "images/people/maksat-kengeskanov.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Rikhat Akizhanov",
+      "image": "images/people/rikhat-akizhanov.jpg",
+      "source": "https://mbzuai.ac.ae/news-events/commencement-ceremonies/commencement-2025",
+      "imageSource": "https://mbzuai.ac.ae/content/media/styles/1_1_small/public/2026-07/rikhat-akizhanov.jpg?itok=0wJzYkkq",
+      "displayImage": "images/people/rikhat-akizhanov.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Youssef Ghallab",
+      "image": "images/people/youssef-ghallab.jpg",
+      "source": "https://github.com/Youssef-Ghallab",
+      "notes": "Portrait supplied directly by Ivan Laptev on 2026-11-27.",
+      "imageSource": "User-provided attachment: codex-clipboard-0454cb51-5a67-49e6-ad9e-65a4a5c064ca.png",
+      "displayImage": "images/people/high-resolution/youssef-ghallab.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Quang Van Nguyen",
+      "image": "images/people/quang-nguyen.jpg",
+      "source": "https://zquang2202.github.io/",
+      "imageSource": "https://zquang2202.github.io/assets/img/profile.jpg",
+      "displayImage": "images/people/quang-nguyen.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Timofei Amosov",
+      "image": "images/people/timofei-amosov.jpg",
+      "source": "https://timofei.amosov.net/contact/",
+      "notes": "Portrait supplied directly by Ivan Laptev on 2026-11-27.",
+      "displayImage": "images/people/timofei-amosov.jpg",
+      "imageSource": "User-provided attachment: codex-clipboard-77a500b1-443c-4ba7-8736-02947934c7ed.png",
+      "framing": "Individual CSS crop in portraits.css centers the face and matches the scale of the other team portraits; source photograph preserved."
+    },
+    {
+      "name": "Faadil Shaikh",
+      "image": null,
+      "source": null,
+      "notes": "No verifiable public portrait found; use initials placeholder."
+    },
+    {
+      "name": "Nikolai Kaliazin",
+      "image": "images/people/nikolai-kaliazin.jpg",
+      "source": "https://www.linkedin.com/in/nikolay-kalyazin/",
+      "notes": "Portrait and LinkedIn profile supplied directly by Ivan Laptev on 2026-11-27.",
+      "imageSource": "User-provided attachment: codex-clipboard-fad5c24e-d307-421e-92c5-66109e2bcd68.png",
+      "displayImage": "images/people/nikolai-kaliazin.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    },
+    {
+      "name": "Viacheslav Iablochnikov",
+      "image": null,
+      "source": null,
+      "notes": "No verifiable public portrait found; use initials placeholder."
+    },
+    {
+      "name": "Jiaqi Liu",
+      "image": "images/people/jiaqi-liu.jpg",
+      "source": "https://jqliu09.github.io/",
+      "notes": "Personal webpage supplied by Ivan Laptev on 2026-11-27; portrait downloaded from its profile photo.",
+      "imageSource": "https://jqliu09.github.io/images/jiaqiliu_2023.png",
+      "displayImage": "images/people/high-resolution/jiaqi-liu.jpg",
+      "framing": "Individual CSS crop in portraits.css centers the face and normalizes its scale; source photograph preserved."
+    }
+  ],
+  "papers": [
+    {
+      "slug": "igpc",
+      "shortName": "iGPC",
+      "title": "iGPC: Generative Motion Priors for Object-Aware Humanoid Interaction",
+      "authors": [
+        "Anujith Muraleedharan",
+        "Abdul Ahad Butt",
+        "Nolan Fey",
+        "Yash Prabhu",
+        "Anamika J H",
+        "Sandor Felber",
+        "Maurice Rahme",
+        "Ivan Laptev"
+      ],
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.08120",
+      "paperUrl": "https://arxiv.org/abs/2610.08120",
+      "projectLabel": "Paper",
+      "image": "images/papers/igpc.jpg",
+      "imageSource": "https://arxiv.org/html/2610.08120v2/teaser_igpc.png",
+      "notes": "Title and author order verified against arXiv v2 on 28 November 2026. No accepted venue or separate project page listed. Thumbnail uses the complete teaser figure."
+    },
+    {
+      "slug": "gala",
+      "shortName": "GALA",
+      "title": "One Basis to Animate Them All: Gaussian Blendshape Distillation for Real-Time Avatars",
+      "authors": [
+        "Ramazan Fazylov",
+        "Stamatis Lefkimmiatis",
+        "Ivan Laptev"
+      ],
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://ramazan793.github.io/gala/",
+      "paperUrl": "https://arxiv.org/abs/2610.02207",
+      "image": "images/papers/gala.jpg",
+      "imageSource": "https://ramazan793.github.io/gala/static/img/social_preview.jpg",
+      "notes": "The project shorthand is GALA. Full title verified on arXiv. No accepted venue listed."
+    },
+    {
+      "slug": "pact",
+      "shortName": "PACT",
+      "title": "PACT: End-to-End Learning of Human Pose, Contacts, and Forces from Video",
+      "authors": [
+        "Rikhat Akizhanov",
+        "Yangsong Zhang",
+        "Nikolai Kaliazin",
+        "Peter Wolf",
+        "Yoshihiko Nakamura",
+        "Pascal Fua",
+        "Fabio Pizzati",
+        "Ivan Laptev"
+      ],
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://rihat99.github.io/PACT/",
+      "paperUrl": "https://arxiv.org/abs/2610.00451",
+      "image": "images/papers/pact.jpg",
+      "imageSource": "https://rihat99.github.io/PACT/static/img/teaser.jpg",
+      "notes": "Project page explicitly says In submission · 2026."
+    },
+    {
+      "slug": "timelinecontrol",
+      "shortName": "TimelineControl",
+      "title": "Streaming Multi-Track Timeline Control for 3D Human Motion Generation",
+      "authors": [
+        "Yangsong Zhang",
+        "Anujith Muraleedharan",
+        "Rikhat Akizhanov",
+        "Gül Varol",
+        "Fabio Pizzati",
+        "Ivan Laptev"
+      ],
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://mael-zys.github.io/TimelineControl/",
+      "paperUrl": "https://arxiv.org/abs/2610.03873",
+      "image": "images/papers/timelinecontrol.jpg",
+      "imageSource": "https://mael-zys.github.io/TimelineControl/resrc/teaser.png",
+      "notes": "User called this StreamlineControl; current project is TimelineControl. Project page says arXiv 2026."
+    },
+    {
+      "slug": "physmodpo",
+      "shortName": "PhysMoDPO",
+      "title": "PhysMoDPO: Physically-Plausible Humanoid Motion with Preference Optimization",
+      "authors": [
+        "Yangsong Zhang",
+        "Anujith Muraleedharan",
+        "Rikhat Akizhanov",
+        "Abdul Ahad Butt",
+        "Gül Varol",
+        "Pascal Fua",
+        "Fabio Pizzati",
+        "Ivan Laptev"
+      ],
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://mael-zys.github.io/PhysMoDPO/",
+      "paperUrl": "https://arxiv.org/abs/2603.13228",
+      "image": "images/papers/physmodpo.jpg",
+      "imageSource": "https://mael-zys.github.io/PhysMoDPO/resrc/teaser.png",
+      "notes": "Title, authors, and arXiv 2026 status verified on the project page and arXiv on 28 November 2026. Thumbnail uses the complete project teaser."
+    },
+    {
+      "slug": "geophys",
+      "shortName": "GeoPhys",
+      "title": "GeoPhys: The Geometry of Physical Plausibility",
+      "authors": [
+        "Christian Internò",
+        "Alexander Pondaven",
+        "Habon Issa",
+        "Fabio Pizzati",
+        "Francesco Pinto",
+        "Markus Olhofer",
+        "Ivan Laptev",
+        "Philip Torr",
+        "Eero P. Simoncelli",
+        "Barbara Hammer",
+        "David Klindt"
+      ],
+      "venue": "NeurIPS",
+      "year": 2026,
+      "url": "https://christianinterno.com/GeoPhys/",
+      "paperUrl": "https://arxiv.org/abs/2606.20707",
+      "image": "images/papers/geophys.jpg",
+      "imageSource": "https://christianinterno.com/GeoPhys/static/images/fig1.png",
+      "notes": "Title and author order verified against the official project page and arXiv on 28 November 2026. Project title capitalization retained. Venue corrected to NeurIPS 2026 per user confirmation on 28 November 2026. Thumbnail uses the complete project Figure 1."
+    },
+    {
+      "slug": "unfoldart",
+      "shortName": "UnfoldArt",
+      "title": "UnfoldArt: Zero-Shot Recovery of Full Articulated 3D Objects from Text or Image",
+      "authors": [
+        "Mohamed El Amine Boudjoghra",
+        "Ivan Laptev",
+        "Angela Dai"
+      ],
+      "venue": "NeurIPS",
+      "year": 2026,
+      "url": "https://aminebdj.github.io/unfoldart/",
+      "paperUrl": "https://arxiv.org/abs/2606.30608",
+      "image": "images/papers/unfoldart.jpg",
+      "imageSource": "https://aminebdj.github.io/unfoldart/static/videos/short_teaser.mp4",
+      "notes": "Venue updated to NeurIPS 2026 by Ivan Laptev on 2026-11-27. Full title from project BibTeX. Thumbnail is a still at 2 seconds from project teaser."
+    },
+    {
+      "slug": "cause-effect",
+      "shortName": "From Cause to Effect",
+      "title": "From Cause to Effect: Generating Intermediate Event Chains in Videos",
+      "authors": [
+        "Ridouane Ghermi",
+        "Vicky Kalogeiton",
+        "Ivan Laptev"
+      ],
+      "venue": "EMNLP",
+      "year": 2026,
+      "url": "https://aclanthology.org/2026.emnlp-main.2498/",
+      "paperUrl": "https://aclanthology.org/2026.emnlp-main.2498.pdf",
+      "image": "images/papers/cause-effect.jpg",
+      "imageSource": "https://aclanthology.org/thumb/2026.emnlp-main.2498.jpg",
+      "notes": "ACL Anthology confirms EMNLP 2026. Project link printed in paper (https://ridouaneg.github.io/ccg) returns 404; use ACL Paper page label. Thumbnail cropped from official ACL first-page preview.",
+      "projectLabel": "Paper page"
+    },
+    {
+      "slug": "interpose",
+      "shortName": "InterPose",
+      "title": "InterPose: Learning to Generate Human-Object Interactions from Large-Scale Web Videos",
+      "authors": [
+        "Yangsong Zhang",
+        "Abdul Ahad Butt",
+        "Gül Varol",
+        "Ivan Laptev"
+      ],
+      "venue": "3DV",
+      "year": 2026,
+      "url": "https://mael-zys.github.io/InterPose/",
+      "paperUrl": "https://arxiv.org/abs/2509.00767",
+      "image": "images/papers/interpose.jpg",
+      "imageSource": "https://mael-zys.github.io/InterPose/resrc/teaser_final.jpg",
+      "notes": "Venue and year confirmed by project heading and BibTeX; paper URL taken from project page."
+    },
+    {
+      "slug": "kinemask",
+      "shortName": "KineMask",
+      "title": "Learning to Generate Rigid Body Interactions with Video Diffusion Models",
+      "authors": [
+        "David Romero",
+        "Ariana Bermudez",
+        "Viacheslav Iablochnikov",
+        "Hao Li",
+        "Fabio Pizzati",
+        "Ivan Laptev"
+      ],
+      "venue": "ECCV",
+      "year": 2026,
+      "url": "https://daromog.github.io/KineMask/",
+      "paperUrl": "https://arxiv.org/abs/2510.02284",
+      "image": "images/papers/kinemask.jpg",
+      "imageSource": "https://daromog.github.io/KineMask/assets/images/teaser_image.jpg",
+      "notes": "Current full title and authors from arXiv v4; ECCV 2026 from project heading. Website HTML title is outdated."
+    },
+    {
+      "slug": "messykitchens",
+      "shortName": "MessyKitchens",
+      "title": "MessyKitchens: Contact-rich Object-level 3D Scene Reconstructions",
+      "authors": [
+        "Junaid Ahmed Ansari",
+        "Ran Ding",
+        "Fabio Pizzati",
+        "Ivan Laptev"
+      ],
+      "venue": "ECCV",
+      "year": 2026,
+      "url": "https://messykitchens.github.io/",
+      "paperUrl": "https://arxiv.org/abs/2603.16868",
+      "image": "images/papers/messykitchens.jpg",
+      "imageSource": "https://messykitchens.github.io/resrc/teaser.png",
+      "notes": "Project heading confirms ECCV 2026 accepted. Junaid and Ran are equal contribution."
+    },
+    {
+      "slug": "sf20k",
+      "shortName": "SF20K",
+      "title": "Long Story Short: Story-level Video Understanding from 20K Short Films",
+      "authors": [
+        "Ridouane Ghermi",
+        "Xi Wang",
+        "Vicky Kalogeiton",
+        "Ivan Laptev"
+      ],
+      "venue": "International Journal of Computer Vision (IJCV)",
+      "year": 2026,
+      "url": "https://ridouaneg.github.io/sf20k.html",
+      "paperUrl": "https://arxiv.org/abs/2406.10221",
+      "image": "images/papers/sf20k.jpg",
+      "imageSource": "https://ridouaneg.github.io/sf20k/static/images/samples/sample1.png",
+      "notes": "Current title/venue/year verified on arXiv v3: IJCV Volume 134, article 396 (2026), DOI 10.1007/s11263-026-02940-x. Author homepage lists older year 2024. Thumbnail is the project page Songkran film/Q&A example figure."
+    },
+    {
+      "slug": "blazer",
+      "shortName": "BLAZER",
+      "title": "BLAZER: Bootstrapping LLM-based Manipulation Agents with Zero-Shot Data Generation",
+      "authors": [
+        "Rocktim Jyoti Das",
+        "Harsh Singh",
+        "Diana Turmakhan",
+        "Muhammad Abdullah Sohail",
+        "Mingfei Han",
+        "Preslav Nakov",
+        "Fabio Pizzati",
+        "Ivan Laptev"
+      ],
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "url": "https://blazer-llm-agent.github.io/",
+      "paperUrl": "https://arxiv.org/abs/2510.08572v1",
+      "image": "images/papers/blazer.jpg",
+      "imageSource": "https://arxiv.org/html/2510.08572v1/icra2026_teaser.png",
+      "notes": "Title and author order verified on arXiv and the official project page on 28 November 2026. No accepted conference or journal venue listed. Thumbnail uses the complete overview figure from arXiv v1."
+    },
+    {
+      "slug": "malmm",
+      "shortName": "MALMM",
+      "title": "MALMM: Multi-Agent Large Language Models for Zero-Shot Robotic Manipulation",
+      "authors": [
+        "Harsh Singh",
+        "Rocktim Jyoti Das",
+        "Mingfei Han",
+        "Preslav Nakov",
+        "Ivan Laptev"
+      ],
+      "venue": "IROS",
+      "year": 2025,
+      "url": "https://malmm1.github.io/",
+      "paperUrl": "https://malmm1.github.io/assets/IROS_2025_malmm_v8.pdf",
+      "image": "images/papers/malmm.jpg",
+      "imageSource": "https://malmm1.github.io/media/figures/Pipeline.png",
+      "notes": "Venue from Ivan Laptev personal publication list and final paper filename. Harsh and Rocktim are equal contribution."
+    },
+    {
+      "slug": "scanedit",
+      "shortName": "ScanEdit",
+      "title": "ScanEdit: Hierarchically-Guided Functional 3D Scan Editing",
+      "authors": [
+        "Mohamed El Amine Boudjoghra",
+        "Ivan Laptev",
+        "Angela Dai"
+      ],
+      "venue": "ICCV",
+      "year": 2025,
+      "url": "https://aminebdj.github.io/scanedit/",
+      "paperUrl": "https://arxiv.org/abs/2504.15049",
+      "image": "images/papers/scanedit.jpg",
+      "imageSource": "https://aminebdj.github.io/scanedit/static/images/teaser_figure.png",
+      "notes": "Venue confirmed by CVF proceedings and Ivan Laptev personal publication list."
+    },
+    {
+      "slug": "phyblock",
+      "shortName": "PhyBlock",
+      "title": "PhyBlock: A Progressive Benchmark for Physical Understanding and Planning via 3D Block Assembly",
+      "authors": [
+        "Liang Ma",
+        "Jiajun Wen",
+        "Min Lin",
+        "Rongtao Xu",
+        "Xiwen Liang",
+        "Bingqian Lin",
+        "Jun Ma",
+        "Yongxin Wang",
+        "Ziming Wei",
+        "Haokun Lin",
+        "Mingfei Han",
+        "Meng Cao",
+        "Bokui Chen",
+        "Ivan Laptev",
+        "Xiaodan Liang"
+      ],
+      "venue": "NeurIPS (Datasets and Benchmarks)",
+      "year": 2025,
+      "url": "https://phyblock.github.io/",
+      "paperUrl": "https://arxiv.org/abs/2506.08708",
+      "image": "images/papers/phyblock.jpg",
+      "imageSource": "https://phyblock.github.io/static/images/PHYPART.png",
+      "notes": "Venue confirmed by NeurIPS official proceedings, despite stale project page BibTeX listing only arXiv.",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/9e97206b14d09c0da5c7fea47a67c6ac-Abstract-Datasets_and_Benchmarks_Track.html"
+    },
+    {
+      "slug": "radar",
+      "shortName": "RADAR",
+      "title": "Towards Reliable Identification of Diffusion-based Image Manipulations",
+      "authors": [
+        "Alex Costanzino",
+        "Woody Bayliss",
+        "Juil Sock",
+        "Marc Gorriz Blanch",
+        "Danijela Horak",
+        "Ivan Laptev",
+        "Philip Torr",
+        "Fabio Pizzati"
+      ],
+      "venue": "NeurIPS",
+      "year": 2025,
+      "url": "https://alex-costanzino.github.io/radar/",
+      "paperUrl": "https://www.arxiv.org/abs/2506.05466",
+      "image": "images/papers/radar.jpg",
+      "imageSource": "https://alex-costanzino.github.io/radar/static/images/alex_pipeline_final.jpg",
+      "notes": "Venue from project heading: Accepted at NeurIPS 2025."
+    },
+    {
+      "slug": "roomtour3d",
+      "shortName": "RoomTour3D",
+      "title": "RoomTour3D: Geometry-Aware Video-Instruction Tuning for Embodied Navigation",
+      "authors": [
+        "Mingfei Han",
+        "Liang Ma",
+        "Kamila Zhumakhanova",
+        "Ekaterina Radionova",
+        "Jingyi Zhang",
+        "Xiaojun Chang",
+        "Xiaodan Liang",
+        "Ivan Laptev"
+      ],
+      "venue": "CVPR",
+      "year": 2025,
+      "url": "https://roomtour3d.github.io/",
+      "paperUrl": "https://arxiv.org/abs/2412.08591",
+      "image": "images/papers/roomtour3d.jpg",
+      "imageSource": "https://roomtour3d.github.io/static/images/data_generation_pipeline.png",
+      "notes": "Venue and year from official CVF proceedings, overriding incorrect project BibTeX year 2023.",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Han_RoomTour3D_Geometry-Aware_Video-Instruction_Tuning_for_Embodied_Navigation_CVPR_2025_paper.html"
+    }
+  ]
+}

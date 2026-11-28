@@ -1,0 +1,109 @@
+/* Individual square crop windows for the team portraits. Original images are preserved. */
+.portrait-anujith-muraleedharan {
+  --portrait-width: 152.277%;
+  --portrait-height: 139.080%;
+  --portrait-left: -24.884%;
+  --portrait-top: -3.942%;
+}
+.portrait-asif-hanif {
+  --portrait-width: 107.296%;
+  --portrait-height: 107.296%;
+  --portrait-left: 0.000%;
+  --portrait-top: -7.296%;
+}
+.portrait-david-romero {
+  --portrait-width: 230.769%;
+  --portrait-height: 206.538%;
+  --portrait-left: -70.385%;
+  --portrait-top: -16.538%;
+}
+.portrait-diana-turmakhan {
+  --portrait-width: 169.229%;
+  --portrait-height: 169.229%;
+  --portrait-left: -28.300%;
+  --portrait-top: -20.005%;
+}
+.portrait-fabio-pizzati {
+  --portrait-width: 183.776%;
+  --portrait-height: 245.035%;
+  --portrait-left: -83.157%;
+  --portrait-top: -31.217%;
+}
+.portrait-jiaqi-liu {
+  --portrait-width: 221.905%;
+  --portrait-height: 285.459%;
+  --portrait-left: -64.762%;
+  --portrait-top: -40.476%;
+}
+.portrait-jinyi-sun {
+  --portrait-width: 115.385%;
+  --portrait-height: 115.385%;
+  --portrait-left: -15.385%;
+  --portrait-top: -9.615%;
+}
+.portrait-junaid-ansari {
+  --portrait-width: 100.000%;
+  --portrait-height: 121.212%;
+  --portrait-left: 0.000%;
+  --portrait-top: 0.000%;
+}
+.portrait-maksat-kengeskanov {
+  --portrait-width: 107.746%;
+  --portrait-height: 107.746%;
+  --portrait-left: -4.240%;
+  --portrait-top: -7.155%;
+}
+.portrait-nikolai-kaliazin {
+  --portrait-width: 121.562%;
+  --portrait-height: 121.562%;
+  --portrait-left: -5.000%;
+  --portrait-top: -7.812%;
+}
+.portrait-nina-konovalova {
+  --portrait-width: 122.035%;
+  --portrait-height: 162.713%;
+  --portrait-left: 0.000%;
+  --portrait-top: -2.305%;
+}
+.portrait-quang-nguyen {
+  --portrait-width: 346.408%;
+  --portrait-height: 346.408%;
+  --portrait-left: -129.766%;
+  --portrait-top: -60.538%;
+}
+.portrait-ramazan-fazylov {
+  --portrait-width: 100.000%;
+  --portrait-height: 143.198%;
+  --portrait-left: 0.000%;
+  --portrait-top: -8.353%;
+}
+.portrait-ran-ding {
+  --portrait-width: 443.477%;
+  --portrait-height: 332.608%;
+  --portrait-left: -181.471%;
+  --portrait-top: -120.891%;
+}
+.portrait-rikhat-akizhanov {
+  --portrait-width: 109.789%;
+  --portrait-height: 109.789%;
+  --portrait-left: 0.000%;
+  --portrait-top: -9.789%;
+}
+.portrait-yangsong-zhang {
+  --portrait-width: 105.948%;
+  --portrait-height: 136.413%;
+  --portrait-left: -3.018%;
+  --portrait-top: -6.122%;
+}
+.portrait-youssef-ghallab {
+  --portrait-width: 288.933%;
+  --portrait-height: 288.933%;
+  --portrait-left: -32.356%;
+  --portrait-top: -60.638%;
+}
+.portrait-timofei-amosov {
+  --portrait-width: 111.111%;
+  --portrait-height: 111.111%;
+  --portrait-left: -8.333%;
+  --portrait-top: -5.556%;
+}
