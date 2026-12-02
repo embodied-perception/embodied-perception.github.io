@@ -47,8 +47,9 @@ Original files are preserved. Higher-resolution copies, where available, are sto
 
 ## Paper metadata notes
 
-All 19 requested papers are included. iGPC appears first, PhysMoDPO follows TimelineControl, GeoPhys follows PhysMoDPO, and BLAZER precedes MALMM among the 2025 papers. The original 14 projects retain their requested order. Titles and publication details were checked against project pages and primary publication records on 27–28 November 2026.
+All 20 requested papers are included. RoCoCo appears first, followed by iGPC; PhysMoDPO follows TimelineControl, GeoPhys follows PhysMoDPO, and BLAZER precedes MALMM among the 2025 papers. The original 14 projects retain their requested order. Titles and publication details were checked against project pages and primary publication records on 27–28 November 2026.
 
+- **RoCoCo** is an arXiv preprint from December 2026. Its title, authors, paper link, and thumbnail were checked against the project page and arXiv on 2 December 2026.
 - The supplied StreamlineControl link is currently called **TimelineControl**.
 - KineMask's current paper title is **KineMask: Learning to Generate Rigid Body Interactions with Video Diffusion Models**.
 - The story-level video understanding paper is **Long Story Short: Story-level Video Understanding from 20K Short Films**.

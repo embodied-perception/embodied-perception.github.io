@@ -167,6 +167,25 @@
   ],
   "papers": [
     {
+      "slug": "rococo",
+      "shortName": "RoCoCo",
+      "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
+      "authors": [
+        "Maksat Kengeskanov",
+        "Nina Konovalova",
+        "Ramazan Fazylov",
+        "Fabio Pizzati",
+        "Ivan Laptev"
+      ],
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://kmaksatk.github.io/rococo/",
+      "paperUrl": "https://arxiv.org/abs/2612.02450",
+      "image": "images/papers/rococo.jpg",
+      "imageSource": "https://kmaksatk.github.io/rococo/assets/img/video_poster.jpg",
+      "notes": "Title, author order, and arXiv preprint status verified against the project page and arXiv on 2 December 2026. Submitted to arXiv on 1 December 2026. Thumbnail uses the unmodified project video poster."
+    },
+    {
       "slug": "igpc",
       "shortName": "iGPC",
       "title": "iGPC: Generative Motion Priors for Object-Aware Humanoid Interaction",
