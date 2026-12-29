@@ -47,7 +47,7 @@ Original files are preserved. Higher-resolution copies, where available, are sto
 
 ## Paper metadata notes
 
-All 20 requested papers are included. RoCoCo appears first, followed by iGPC; PhysMoDPO follows TimelineControl, GeoPhys follows PhysMoDPO, and BLAZER precedes MALMM among the 2025 papers. The original 14 projects retain their requested order. Titles and publication details were checked against project pages and primary publication records on 27–28 November 2026.
+The Papers section lists 22 papers. The five ICLR 2027 entries are GALA, PACT, TimelineControl, ManipArena, and Taming VLAs, in that order. RoCoCo and iGPC follow. The remaining papers keep their previous order.
 
 - **RoCoCo** is an arXiv preprint from December 2026. Its title, authors, paper link, and thumbnail were checked against the project page and arXiv on 2 December 2026.
 - The supplied StreamlineControl link is currently called **TimelineControl**.
@@ -55,6 +55,6 @@ All 20 requested papers are included. RoCoCo appears first, followed by iGPC; Ph
 - The story-level video understanding paper is **Long Story Short: Story-level Video Understanding from 20K Short Films**.
 - **From Cause to Effect** links to its working ACL Anthology page because the separate project URL printed in the paper returned 404.
 - Projects without a confirmed conference or journal venue are labeled **arXiv preprint**.
-- **iGPC** has a single Paper link to its arXiv abstract page; its thumbnail is the teaser figure from the paper.
+- **iGPC** links to [the project page](https://anujithm.github.io/iGPC/) and the [arXiv abstract](https://arxiv.org/abs/2610.08120). Its thumbnail is the teaser figure from the paper.
 
 The page uses a light background, green accents, spare navigation, and strong typography inspired by GALA, with thumbnail-and-text publication rows inspired by Ivan Laptev's personal homepage.
